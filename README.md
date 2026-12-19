@@ -71,7 +71,7 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
   <br /><br />
   <a href="https://github.com/angelferrer200444-oss">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=angelferrer200444-oss&bg_color=0D1410&color=C4D962&line=84A93C&point=EEF2E6&area=true&area_color=4F7D42&border_color=2B4229&title_color=EEF2E6"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=angelferrer200444-oss&theme=merko"
       width="100%"
       alt="GitHub Activity Graph"
     />
