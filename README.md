@@ -1,12 +1,27 @@
 <div align="center">
-  <img src="assets/Banner1.png" width="100%" alt="Angel Ferrer - Estudiante y desarrollador">
+  <img src="./assets/banner.jpg" width="100%" alt="Bienvenido al GitHub de Angel Ferrer" />
 </div>
 
-# 👾 ¡Hola! Soy Angel Ferrer
+<div align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/github/forks/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=git&logoColor=EEF2E6&label=FORKS&color=4F7D42&labelColor=131C15" alt="GitHub Forks" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
+    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" />
+  </a>
+</div>
 
-### 💻 Estudiante | Desarrollador | Entusiasta de la tecnología
+<br />
 
-¡Bienvenido a mi perfil de GitHub!
+<img align="left" width="230" src="./assets/subaru-emblem.png" alt="Subaru Natsuki" />
+
+### Who Am I?
+
+> **¡Hola! Soy Angel Ferrer**  
+> **Estudiante · Desarrollador · Entusiasta de la tecnología**
 
 Actualmente soy estudiante de la **Facultad Experimental de Ciencias de la Universidad del Zulia (LUZ)**. Me interesa el mundo de la programación, el desarrollo de software y la creación de soluciones tecnológicas.
 
@@ -14,56 +29,83 @@ Me apasiona convertir ideas en proyectos funcionales, experimentar con nuevas he
 
 También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia Artificial (IA)**. Siempre que tengo la oportunidad, exploro estas tecnologías y las pongo en práctica en mis proyectos para descubrir nuevas formas de desarrollar y resolver problemas.
 
----
+<br clear="left" />
 
-## 🎮 Tecnologías y herramientas
-
-<div align="center">
-
-## 💡 Lenguajes de programación
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-## ⚙️ Herramientas y tecnologías
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 📊 Estadísticas de GitHub
+<br />
 
 <div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=angelferrer200444-oss&show_icons=true&theme=tokyonight&hide_border=true&locale=es" width="100%" alt="Estadísticas de GitHub">
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=angelferrer200444-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Lenguajes más utilizados">
-
+  <p><strong>You can Click here</strong></p>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-4F7D42?style=for-the-badge&logo=linkedin&logoColor=EEF2E6" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-3E6B38?style=for-the-badge&logo=gmail&logoColor=EEF2E6" alt="Gmail" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-131C15?style=for-the-badge&logo=vercel&logoColor=C4D962" alt="Portfolio" />
+  </a>
 </div>
 
----
+<br />
 
-## 📫 Contacto
+<table>
+  <tr>
+    <td width="84%">
 
-¿Tienes alguna idea, propuesta o proyecto interesante? ¡Me gustaría conocerlo!
+> [!NOTE]
+> **Filosofía de desarrollo**  
+> *El código nunca está terminado; solo evoluciona.*  
+> *Lo que ves aquí está construido con práctica, curiosidad y persistencia.*
 
-- 📧 **Correo:** [angelferrer200444@gmail.com](mailto:angelferrer200444@gmail.com)
-- 🐙 **GitHub:** [@angelferrer200444-oss](https://github.com/angelferrer200444-oss)
+</td>
+    <td width="16%" align="center" valign="middle">
+      <img src="./assets/crest-divider.svg" width="84" alt="Witch Eye Emblem" />
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
 <div align="center">
-
-### 👾 «Cada línea de código es una nueva oportunidad para crear algo increíble».
-
-**Gracias por visitar mi perfil. ¡Nos vemos en el próximo proyecto!** 🚀
-
+  <img src="./assets/header-contributions.svg" alt="My Contributions" />
+  <br /><br />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1410&color=C4D962&line=84A93C&point=EEF2E6&area=true&area_color=4F7D42&border_color=2B4229&title_color=EEF2E6"
+      width="100%"
+      alt="GitHub Activity Graph"
+    />
+  </a>
 </div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="48%" valign="top" align="center">
+      <img src="./assets/header-tech-stack.svg" alt="My Tech Stack" />
+      <br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,fastapi,git,github,linux,vscode,docker,tailwind&perline=5&theme=dark" alt="Tech Stack Icons" />
+      </a>
+    </td>
+    <td width="52%" valign="top" align="center">
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_FEATURED_REPO">
+        <img
+          src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_FEATURED_REPO&bg_color=131C15&title_color=C4D962&text_color=EEF2E6&icon_color=84A93C&border_color=2B4229"
+          width="100%"
+          alt="Featured Repository"
+        />
+      </a>
+      <br /><br />
+      <a href="https://github.com/YOUR_GITHUB_USERNAME">
+        <img
+          src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&background=131C15&border=2B4229&stroke=2B4229&ring=84A93C&fire=C4D962&currStreakNum=EEF2E6&sideNums=EEF2E6&currStreakLabel=C4D962&sideLabels=84A93C&dates=94A396"
+          width="100%"
+          alt="GitHub Streak Stats"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
+
