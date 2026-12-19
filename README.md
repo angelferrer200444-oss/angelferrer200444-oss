@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" />
+  <a href="https://github.com/angelferrer200444-oss?tab=repositories">
+    <img src="https://img.shields.io/github/stars/angelferrer200444-oss?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/forks/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=git&logoColor=EEF2E6&label=FORKS&color=4F7D42&labelColor=131C15" alt="GitHub Forks" />
+  <a href="https://github.com/angelferrer200444-oss?tab=repositories">
+    <img src="https://img.shields.io/github/forks/angelferrer200444-oss?style=for-the-badge&logo=git&logoColor=EEF2E6&label=FORKS&color=4F7D42&labelColor=131C15" alt="GitHub Forks" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" />
+  <a href="https://github.com/angelferrer200444-oss?tab=followers">
+    <img src="https://img.shields.io/github/followers/angelferrer200444-oss?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" />
   </a>
 </div>
 
@@ -35,13 +35,13 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 
 <div align="center">
   <p><strong>You can Click here</strong></p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <a href="https://ve.linkedin.com/in/angel-ferrer-ba60b3399" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-4F7D42?style=for-the-badge&logo=linkedin&logoColor=EEF2E6" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:angelferrer200444@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-3E6B38?style=for-the-badge&logo=gmail&logoColor=EEF2E6" alt="Gmail" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/angelferrer200444-oss" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-131C15?style=for-the-badge&logo=vercel&logoColor=C4D962" alt="Portfolio" />
   </a>
 </div>
@@ -69,9 +69,9 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 <div align="center">
   <img src="./assets/header-contributions.svg" alt="My Contributions" />
   <br /><br />
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/angelferrer200444-oss">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1410&color=C4D962&line=84A93C&point=EEF2E6&area=true&area_color=4F7D42&border_color=2B4229&title_color=EEF2E6"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=angelferrer200444-oss&bg_color=0D1410&color=C4D962&line=84A93C&point=EEF2E6&area=true&area_color=4F7D42&border_color=2B4229&title_color=EEF2E6"
       width="100%"
       alt="GitHub Activity Graph"
     />
@@ -90,17 +90,17 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
       </a>
     </td>
     <td width="52%" valign="top" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_FEATURED_REPO">
+      <a href="https://github.com/YaskCode-laboratory/Book-Wellness">
         <img
-          src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_FEATURED_REPO&bg_color=131C15&title_color=C4D962&text_color=EEF2E6&icon_color=84A93C&border_color=2B4229"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=YaskCode-laboratory&repo=Book-Wellness&bg_color=131C15&title_color=C4D962&text_color=EEF2E6&icon_color=84A93C&border_color=2B4229"
           width="100%"
-          alt="Featured Repository"
+          alt="Book-Wellness Repository"
         />
       </a>
       <br /><br />
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
+      <a href="https://github.com/angelferrer200444-oss">
         <img
-          src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&background=131C15&border=2B4229&stroke=2B4229&ring=84A93C&fire=C4D962&currStreakNum=EEF2E6&sideNums=EEF2E6&currStreakLabel=C4D962&sideLabels=84A93C&dates=94A396"
+          src="https://streak-stats.demolab.com/?user=angelferrer200444-oss&background=131C15&border=2B4229&stroke=2B4229&ring=84A93C&fire=C4D962&currStreakNum=EEF2E6&sideNums=EEF2E6&currStreakLabel=C4D962&sideLabels=84A93C&dates=94A396"
           width="100%"
           alt="GitHub Streak Stats"
         />
