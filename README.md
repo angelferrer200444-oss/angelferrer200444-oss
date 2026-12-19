@@ -48,9 +48,10 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 
 <br />
 
-<table>
-  <tr>
-    <td width="84%">
+<div align="center">
+  <table>
+    <tr>
+      <td>
 
 > [!NOTE]
 > **Filosofía de desarrollo**  
@@ -58,11 +59,12 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 > *Lo que ves aquí está construido con práctica, curiosidad y persistencia.*
 
 </td>
-    <td width="16%" align="center" valign="middle">
-      <img src="./assets/crest-divider.svg" width="84" alt="Witch Eye Emblem" />
-    </td>
-  </tr>
-</table>
+      <td align="center" valign="middle">
+        <img src="./assets/crest-divider.svg" width="84" alt="Witch Eye Emblem" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <br />
 
@@ -108,4 +110,5 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
     </td>
   </tr>
 </table>
+
 
