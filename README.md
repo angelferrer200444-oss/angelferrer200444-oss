@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/github/stars/angelferrer200444-oss?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" />
   </a>
   <a href="https://github.com/angelferrer200444-oss?tab=repositories">
-    <img src="https://img.shields.io/github/forks/angelferrer200444-oss?style=for-the-badge&logo=git&logoColor=EEF2E6&label=FORKS&color=4F7D42&labelColor=131C15" alt="GitHub Forks" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fangelferrer200444-oss&query=%24.public_repos&style=for-the-badge&logo=git&logoColor=EEF2E6&label=REPOS&color=4F7D42&labelColor=131C15" alt="GitHub Repositories" />
   </a>
   <a href="https://github.com/angelferrer200444-oss?tab=followers">
     <img src="https://img.shields.io/github/followers/angelferrer200444-oss?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" />
