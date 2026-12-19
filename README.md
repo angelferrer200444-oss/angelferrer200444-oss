@@ -14,8 +14,8 @@
 
 ### Who Am I?
 
-> **¡Hola! Soy Angel Ferrer**  
-> **Estudiante · Desarrollador · Entusiasta de la tecnología**
+**¡Hola! Soy Angel Ferrer**  
+**Estudiante · Desarrollador · Entusiasta de la tecnología**
 
 Actualmente soy estudiante de la **Facultad Experimental de Ciencias de la Universidad del Zulia (LUZ)**. Me interesa el mundo de la programación, el desarrollo de software y la creación de soluciones tecnológicas.
 
@@ -98,5 +98,6 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
     </td>
   </tr>
 </table>
+
 
 
