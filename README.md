@@ -10,17 +10,12 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="middle">
-      <img width="220" src="./assets/subaru-emblem.png" alt="Subaru Natsuki" />
-    </td>
-    <td width="66%" valign="top">
+<img align="left" width="230" src="./assets/subaru-emblem.png" alt="Subaru Natsuki" />
 
 ### Who Am I?
 
-**¡Hola! Soy Angel Ferrer**  
-**Estudiante · Desarrollador · Entusiasta de la tecnología**
+> **¡Hola! Soy Angel Ferrer**  
+> **Estudiante · Desarrollador · Entusiasta de la tecnología**
 
 Actualmente soy estudiante de la **Facultad Experimental de Ciencias de la Universidad del Zulia (LUZ)**. Me interesa el mundo de la programación, el desarrollo de software y la creación de soluciones tecnológicas.
 
@@ -28,9 +23,7 @@ Me apasiona convertir ideas en proyectos funcionales, experimentar con nuevas he
 
 También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia Artificial (IA)**. Siempre que tengo la oportunidad, exploro estas tecnologías y las pongo en práctica en mis proyectos para descubrir nuevas formas de desarrollar y resolver problemas.
 
-</td>
-  </tr>
-</table>
+<br clear="left" />
 
 <br />
 
