@@ -3,15 +3,9 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/angelferrer200444-oss?tab=repositories">
-    <img src="https://img.shields.io/github/stars/angelferrer200444-oss?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/angelferrer200444-oss?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fangelferrer200444-oss&query=%24.public_repos&style=for-the-badge&logo=git&logoColor=EEF2E6&label=REPOS&color=4F7D42&labelColor=131C15" alt="GitHub Repositories" />
-  </a>
-  <a href="https://github.com/angelferrer200444-oss?tab=followers">
-    <img src="https://img.shields.io/github/followers/angelferrer200444-oss?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" />
-  </a>
+  <a href="https://github.com/angelferrer200444-oss?tab=repositories"><img src="https://img.shields.io/github/stars/angelferrer200444-oss?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=EEF2E6&label=STARS&color=4F7D42&labelColor=131C15" alt="GitHub Stars" /></a>
+  <a href="https://github.com/angelferrer200444-oss?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fangelferrer200444-oss&query=%24.public_repos&style=for-the-badge&logo=git&logoColor=EEF2E6&label=REPOS&color=4F7D42&labelColor=131C15" alt="GitHub Repositories" /></a>
+  <a href="https://github.com/angelferrer200444-oss?tab=followers"><img src="https://img.shields.io/github/followers/angelferrer200444-oss?style=for-the-badge&logo=github&logoColor=EEF2E6&label=FOLLOWERS&color=4F7D42&labelColor=131C15" alt="GitHub Followers" /></a>
 </div>
 
 <br />
@@ -35,15 +29,9 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 
 <div align="center">
   <p><strong>You can Click here</strong></p>
-  <a href="https://ve.linkedin.com/in/angel-ferrer-ba60b3399" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-4F7D42?style=for-the-badge&logo=linkedin&logoColor=EEF2E6" alt="LinkedIn" />
-  </a>
-  <a href="mailto:angelferrer200444@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-3E6B38?style=for-the-badge&logo=gmail&logoColor=EEF2E6" alt="Gmail" />
-  </a>
-  <a href="https://github.com/angelferrer200444-oss" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-131C15?style=for-the-badge&logo=vercel&logoColor=C4D962" alt="Portfolio" />
-  </a>
+  <a href="https://ve.linkedin.com/in/angel-ferrer-ba60b3399" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-4F7D42?style=for-the-badge&logo=linkedin&logoColor=EEF2E6" alt="LinkedIn" /></a>
+  <a href="mailto:angelferrer200444@gmail.com"><img src="https://img.shields.io/badge/GMAIL-3E6B38?style=for-the-badge&logo=gmail&logoColor=EEF2E6" alt="Gmail" /></a>
+  <a href="https://github.com/angelferrer200444-oss" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-131C15?style=for-the-badge&logo=vercel&logoColor=C4D962" alt="Portfolio" /></a>
 </div>
 
 <br />
