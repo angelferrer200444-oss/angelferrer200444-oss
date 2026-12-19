@@ -70,34 +70,25 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
 
 <br />
 
-<table>
-  <tr>
-    <td width="48%" valign="top" align="center">
-      <img src="./assets/header-tech-stack.svg" alt="My Tech Stack" />
-      <br /><br />
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,fastapi,git,github,linux,vscode,docker,tailwind&perline=5&theme=dark" alt="Tech Stack Icons" />
-      </a>
-    </td>
-    <td width="52%" valign="top" align="center">
-      <a href="https://github.com/YaskCode-laboratory/Book-Wellness">
-        <img
-          src="https://github-readme-stats.vercel.app/api/pin/?username=YaskCode-laboratory&repo=Book-Wellness&bg_color=131C15&title_color=C4D962&text_color=EEF2E6&icon_color=84A93C&border_color=2B4229"
-          width="100%"
-          alt="Book-Wellness Repository"
-        />
-      </a>
-      <br /><br />
-      <a href="https://github.com/angelferrer200444-oss">
-        <img
-          src="https://streak-stats.demolab.com/?user=angelferrer200444-oss&background=131C15&border=2B4229&stroke=2B4229&ring=84A93C&fire=C4D962&currStreakNum=EEF2E6&sideNums=EEF2E6&currStreakLabel=C4D962&sideLabels=84A93C&dates=94A396"
-          width="100%"
-          alt="GitHub Streak Stats"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td width="48%" valign="middle" align="center">
+        <img src="./assets/header-tech-stack.svg" alt="My Tech Stack" />
+        <br /><br />
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,css,html,git,c,cpp,flask,mysql&perline=5&theme=dark" alt="Tech Stack Icons" /></a>
+        <br /><br />
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" valign="middle" alt="Go" /></a>&nbsp;&nbsp;<em>Próximamente...</em>
+      </td>
+      <td width="52%" valign="middle" align="center">
+        <a href="https://github.com/YaskCode-laboratory/Book-Wellness"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YaskCode-laboratory&repo=Book-Wellness&bg_color=131C15&title_color=C4D962&text_color=EEF2E6&icon_color=84A93C&border_color=2B4229" width="100%" alt="Book-Wellness Repository" /></a>
+        <br /><br />
+        <a href="https://github.com/angelferrer200444-oss"><img src="https://streak-stats.demolab.com/?user=angelferrer200444-oss&background=131C15&border=2B4229&stroke=2B4229&ring=84A93C&fire=C4D962&currStreakNum=EEF2E6&sideNums=EEF2E6&currStreakLabel=C4D962&sideLabels=84A93C&dates=94A396" width="100%" alt="GitHub Streak Stats" /></a>
+      </td>
+    </tr>
+  </table>
+</div>
+
 
 
 
