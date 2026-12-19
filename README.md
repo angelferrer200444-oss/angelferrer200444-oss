@@ -10,7 +10,7 @@
 
 <br />
 
-<img align="left" width="230" src="./assets/subaru-emblem.png" alt="Subaru Natsuki" />
+<img align="left" width="28%" src="./assets/subaru-emblem.png" alt="Subaru Natsuki" />
 
 ### Who Am I?
 
