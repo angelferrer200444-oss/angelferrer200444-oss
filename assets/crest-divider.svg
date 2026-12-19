@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="84" viewBox="0 0 110 84" fill="none">
+  <!-- Witch Cult Eye inspired by user's reference, transparent background, forest green & gold palette -->
+  <circle cx="55" cy="11" r="7.5" fill="#84A93C"/>
+  <circle cx="55" cy="73" r="7.5" fill="#84A93C"/>
+  <circle cx="55" cy="42" r="12.5" fill="#C4D962"/>
+  <path d="M11 26 L26 42 L11 58" stroke="#C4D962" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 26 L84 42 L99 58" stroke="#C4D962" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 42 Q55 15 86 42 Q55 69 24 42 Z" stroke="#C4D962" stroke-width="6" stroke-linejoin="round" fill="none"/>
+</svg>

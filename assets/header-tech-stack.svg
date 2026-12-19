@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="58" viewBox="0 0 340 58" fill="none">
+  <defs>
+    <linearGradient id="lineGold2" x1="20" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F7D42" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4D962"/>
+      <stop offset="100%" stop-color="#4F7D42" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <polygon points="30,10 310,10 326,29 310,48 30,48 14,29" fill="#131C15" fill-opacity="0.85" stroke="#4F7D42" stroke-width="1.2"/>
+  <line x1="22" y1="10" x2="318" y2="10" stroke="url(#lineGold2)" stroke-width="1.3"/>
+  <line x1="22" y1="48" x2="318" y2="48" stroke="url(#lineGold2)" stroke-width="1.3"/>
+  <!-- Left Witch Eye motif -->
+  <g transform="translate(38, 16) scale(0.26)">
+    <path d="M12 18 L24 30 L12 42 M88 18 L76 30 L88 42" stroke="#C4D962" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M22 30 Q50 8 78 30 Q50 52 22 30 Z" stroke="#C4D962" stroke-width="5.5" fill="none"/>
+    <circle cx="50" cy="30" r="10" fill="#C4D962"/>
+    <circle cx="50" cy="6" r="5" fill="#84A93C"/>
+    <circle cx="50" cy="54" r="5" fill="#84A93C"/>
+  </g>
+  <!-- Right Witch Eye motif -->
+  <g transform="translate(276, 16) scale(0.26)">
+    <path d="M12 18 L24 30 L12 42 M88 18 L76 30 L88 42" stroke="#C4D962" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M22 30 Q50 8 78 30 Q50 52 22 30 Z" stroke="#C4D962" stroke-width="5.5" fill="none"/>
+    <circle cx="50" cy="30" r="10" fill="#C4D962"/>
+    <circle cx="50" cy="6" r="5" fill="#84A93C"/>
+    <circle cx="50" cy="54" r="5" fill="#84A93C"/>
+  </g>
+  <text x="170" y="34" text-anchor="middle" fill="#EEF2E6" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="3.5">MY TECH STACK</text>
+</svg>
