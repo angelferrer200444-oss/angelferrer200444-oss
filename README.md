@@ -76,7 +76,7 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
       <td width="48%" valign="middle" align="center">
         <img src="./assets/header-tech-stack.svg" alt="My Tech Stack" />
         <br /><br />
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,css,html,git,c,cpp,flask,mysql&perline=5&theme=dark" alt="Tech Stack Icons" /></a>
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,flask,js,css,html,git,c,cpp,mysql,vscode&perline=5&theme=dark" alt="Tech Stack Icons" /></a>
         <br /><br />
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" valign="middle" alt="Go" /></a>&nbsp;&nbsp;<em>Próximamente...</em>
       </td>
@@ -88,6 +88,7 @@ También me gusta mantenerme al día con las nuevas tendencias en **Inteligencia
     </tr>
   </table>
 </div>
+
 
 
 
